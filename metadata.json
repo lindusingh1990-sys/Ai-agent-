@@ -1,0 +1,6 @@
+{
+  "name": "AmKH",
+  "description": "Personal multi-agent AI studio with an interactive duck-robot companion, unlimited sub-agents, built-in Gemini plus optional ChatGPT/Claude brains, Telegram Bot API, Gmail and WhatsApp intents, voice controls, multilingual support, and encrypted local backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
